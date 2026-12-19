@@ -79,6 +79,8 @@
 ![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=android&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-%2343B02A.svg?style=for-the-badge&logo=selenium&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-%23F9A03C.svg?style=for-the-badge)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white)
@@ -119,10 +121,26 @@
 
 <div align="center">
 
+### 🤖 Recent AI Projects
+
 | 💳 [CardGuru](https://github.com/Hemanth7723/CardGuru) | 💳 [PerkPilot](https://github.com/Hemanth7723/PerkPilot) |
 |---|---|
 | Multi-agent Indian credit card advisor with Google ADK and Gemini. Uses live web verification, official-bank documents, and a 7-dimension scoring engine across 133+ cards. | AI-powered credit card offer optimizer that pairs Gemini with deterministic SQLite calculations for exact cashback, rewards, caps, and checkout savings. |
 | `Python` `Google ADK` `Gemini` `Streamlit` | `Python` `Google ADK` `Gemini` `SQLite` `Streamlit` |
+
+### 📱 Recent Mobile Apps
+
+| 💰 [Expensify](https://github.com/Hemanth7723/Expensify) | 🎵 [Muesic](https://github.com/Hemanth7723/Muesic) |
+|---|---|
+| Local-first Android expense tracker with AES-GCM-encrypted sensitive fields, Room-backed expenses, Jetpack Compose analytics, CSV export, voice entry, and optional Gemini-powered insights. | Privacy-focused Android music player with JioSaavn and YouTube Music streaming, 320 kbps playback, Room playlists, equalizer, visualizer, and offline local storage. |
+| `Kotlin` `Jetpack Compose` `Room` `Gemini` | `Kotlin` `Jetpack Compose` `Room` `MediaPlayer` |
+
+| 💸 [Finsify](https://github.com/Hemanth7723/Finsify) | 💼 [JobTrack](https://github.com/Hemanth7723/Job_Tracking_system) |
+|---|---|
+| Cross-platform personal finance app with local Drift SQLite data, investments, loans, bills, reminders, analytics, voice entry, SMS import, and XLSX export. | Full-stack job application tracker with secure multi-user auth, resume management, application workflows, filtering, and analytics dashboard. |
+| `Flutter` `Dart` `Drift` `SQLite` | `React` `TypeScript` `PocketBase` `SQLite` |
+
+### Earlier Projects
 
 | 🎓 [Student Management System](https://github.com/Hemanth7723/Student_Management_System_v1) | 🧠 [Alzheimer's Detection](https://github.com/Hemanth7723/Alzheimers-Disease-Detection-using-Efficient-Net-Model) |
 |---|---|
