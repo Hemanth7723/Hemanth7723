@@ -17,7 +17,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2000&pause=300&color=38BDF8&center=true&vCenter=true&multiline=false&random=false&width=650&height=50&lines=☕+Java+%26+Spring+Boot+Engineer;🔧+Microservices+%26+REST+API+Design;☁️+Cloud+%7C+DevOps+%7C+Automation;🤖+AI/ML+%26+Deep+Learning+Enthusiast)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2000&pause=300&color=38BDF8&center=true&vCenter=true&multiline=false&random=false&width=650&height=50&lines=☕+Java+%26+Spring+Boot+Engineer;🔧+Microservices+%26+REST+API+Design;☁️+Cloud+%7C+DevOps+%7C+Automation;🤖+Agentic+AI+%26+Gemini+ADK)](https://git.io/typing-svg)
 
 <br/>
 
@@ -48,7 +48,8 @@
 - 🎓 **Integrated M.Tech in CS** from VIT Vellore · CGPA: **8.48 / 10**
 - 🔧 Building **Java Spring Boot microservices** for real-time health validation across environments
 - ⚡ REST-based health check APIs delivering validation decreased **time by 90%**
-- 🌱 Currently deepening expertise in **Spring boot**,**Cloud (GCP)**, **DevOps**, and **Automation**
+- 🤖 Building **agentic AI applications** with Google ADK, Gemini, Python, and Streamlit
+- 🌱 Currently deepening expertise in **Spring Boot**, **Cloud (GCP)**, **DevOps**, and **Automation**
 - 🤝 Open to collaborate on **web dev**, **mobile apps**, and **backend systems**
 - 💡 Strong in **DSA**, **System Design**, **DBMS**, and **Networking**
 - 📫 Reach me → [mail](mailto:hemu11042003@gmail.com) or [linkedin](https://www.linkedin.com/in/venkata-hemanth-palepu-723947246/)
@@ -78,10 +79,14 @@
 ![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=android&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-%2343B02A.svg?style=for-the-badge&logo=selenium&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-%23F9A03C.svg?style=for-the-badge)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google%20ADK-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Cucumber](https://img.shields.io/badge/Cucumber-%2300A818.svg?style=for-the-badge&logo=cucumber&logoColor=white)
 
 ### ⚙️ DevOps & Tools
@@ -116,14 +121,35 @@
 
 <div align="center">
 
-| 🎓 Student Management System | 🧠 Alzheimer's Detection |
+### 🤖 Recent AI Projects
+
+| 💳 [CardGuru](https://github.com/Hemanth7723/CardGuru) | 💳 [PerkPilot](https://github.com/Hemanth7723/PerkPilot) |
 |---|---|
-| Scalable microservices with API Gateway & Service Discovery. RESTful CRUD APIs, H2/MySQL, Docker-containerized, cloud-ready. | EfficientNetB3 deep learning model on 6,400+ MRI images. Achieved **99% accuracy** in disease classification. |
+| Multi-agent Indian credit card advisor with Google ADK and Gemini. Uses live web verification, official-bank documents, and a 7-dimension scoring engine across 133+ cards. | AI-powered credit card offer optimizer that pairs Gemini with deterministic SQLite calculations for exact cashback, rewards, caps, and checkout savings. |
+| `Python` `Google ADK` `Gemini` `Streamlit` | `Python` `Google ADK` `Gemini` `SQLite` `Streamlit` |
+
+### 📱 Recent Mobile Apps
+
+| 💰 [Expensify](https://github.com/Hemanth7723/Expensify) | 🎵 [Muesic](https://github.com/Hemanth7723/Muesic) |
+|---|---|
+| Local-first Android expense tracker with AES-GCM-encrypted sensitive fields, Room-backed expenses, Jetpack Compose analytics, CSV export, voice entry, and optional Gemini-powered insights. | Privacy-focused Android music player with JioSaavn and YouTube Music streaming, 320 kbps playback, Room playlists, equalizer, visualizer, and offline local storage. |
+| `Kotlin` `Jetpack Compose` `Room` `Gemini` | `Kotlin` `Jetpack Compose` `Room` `MediaPlayer` |
+
+| 💸 [Finsify](https://github.com/Hemanth7723/Finsify) | 💼 [JobTrack](https://github.com/Hemanth7723/Job_Tracking_system) |
+|---|---|
+| Cross-platform personal finance app with local Drift SQLite data, investments, loans, bills, reminders, analytics, voice entry, SMS import, and XLSX export. | Full-stack job application tracker with secure multi-user auth, resume management, application workflows, filtering, and analytics dashboard. |
+| `Flutter` `Dart` `Drift` `SQLite` | `React` `TypeScript` `PocketBase` `SQLite` |
+
+### Earlier Projects
+
+| 🎓 [Student Management System](https://github.com/Hemanth7723/Student_Management_System_v1) | 🧠 [Alzheimer's Detection](https://github.com/Hemanth7723/Alzheimers-Disease-Detection-using-Efficient-Net-Model) |
+|---|---|
+| Scalable microservices with API Gateway and Service Discovery. RESTful CRUD APIs, H2/MySQL, Docker-containerized and cloud-ready. | EfficientNetB3 deep learning model on 6,400+ MRI images. Achieved **99% accuracy** in disease classification. |
 | `Java` `Spring Boot` `Spring Cloud` `Gradle` `Docker` | `Python` `TensorFlow` `Keras` `Scikit-learn` |
 
-| 💰 Income Prediction using ML | 🎮 Ng-Hangman |
+| 💰 [Income Prediction using ML](https://github.com/Hemanth7723/Adult-Census-Income-Prediction) | 🎮 [Ng-Hangman](https://github.com/Hemanth7723/ng-hangman) |
 |---|---|
-| Logistic Regression, Decision Tree, Naive Bayes & Random Forest with hyperparameter tuning. Achieved **93% accuracy**. | Interactive Angular SPA with dynamic word generation, life-based game logic, and responsive client-side state management. |
+| Logistic Regression, Decision Tree, Naive Bayes and Random Forest with hyperparameter tuning. Achieved **93% accuracy**. | Interactive Angular SPA with dynamic word generation, life-based game logic, and responsive client-side state management. |
 | `Python` `Pandas` `NumPy` `Scikit-learn` | `Angular` `HTML` `CSS` `JavaScript` |
 
 </div>
